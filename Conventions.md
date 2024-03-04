@@ -1,10 +1,12 @@
 # Code convention
 ### Components
-+ 컴포넌트는 함수 선언식. 이 외에는 화살표 함수로.
+- 컴포넌트는 함수 선언식. 이 외에는 화살표 함수로.
 ### 명명
-- 변수, 상수, 함수 이름 축약 없이 구체적으로 명시 e.g. HandlePWDOnBlur (X) HandlePasswordOnBlur (O)
+- 변수, 상수, 함수 이름 축약 없이 구체적으로 명시 e.g. HandlePasswordOnBlur (O) HandlePWDOnBlur (X) 
 - 상수는 모두 대문자로 _ 연결하여 작성 const AXIOSINSTANCE_TIMEOUT = 3000
-
+- 훅은 use로 시작, 데이터 가져오는 함수는 get으로 시작, 이벤트 핸들러는 handle로 시작
+- 이벤트 인자는 event (O) e (X)
+- useState의 setter callback 함수는 (prev) => {} (O) (curr) => {} (X) (current) => {} (X)
 ### Export rules
 - 컴포넌트는 export default , 변수 함수 훅들은 export 
 # Branch rules
