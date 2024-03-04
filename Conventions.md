@@ -1,6 +1,6 @@
 # Code convention
 ### Components
-- 컴포넌트는 함수 선언식. 이 외에는 화살표 함수로.
++ 컴포넌트는 함수 선언식. 이 외에는 화살표 함수로.
 ### 명명
 - 변수, 상수, 함수 이름 축약 없이 구체적으로 명시 e.g. HandlePWDOnBlur (X) HandlePasswordOnBlur (O)
 - 상수는 모두 대문자로 _ 연결하여 작성 const AXIOSINSTANCE_TIMEOUT = 3000
