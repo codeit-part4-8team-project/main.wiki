@@ -12,6 +12,8 @@
 # Branch rules
 - Branch naming : 기능-이름
 - PR naming : 지선-탬플릿
+# merge rules
+- 한 명 이상 승인하면 머지
 # Commit convetion
 - Type
     - Feat : 새로운 기능 추가, 기존의 기능을 요구 사항에 맞추어 수정
